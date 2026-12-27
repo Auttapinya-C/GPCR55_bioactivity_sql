@@ -36,8 +36,8 @@ SELECT, WHERE, ORDER BY, GROUP BY, HAVING, COUNT, DISTINCT, CASE WHEN, JOIN, CRE
 
 ## Project Structure
 
-"notebooks/": Python notebook used for database exploration.
-"sql/": SQL queries and data cleaning scripts.
+`notebooks/`: Python notebook used for database exploration.
+`sql/`: SQL queries and data cleaning scripts.
 
 ## Learning Outcomes
 
