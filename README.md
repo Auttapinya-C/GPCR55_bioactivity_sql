@@ -26,7 +26,7 @@ Google Colab
 - Explored bioactivity records using SELECT and WHERE.
 - Identified missing values.
 - Investigated duplicate compound records.
-- Grouped bioactivity measurements by assay type.
+- Grouped bioactivity measurements by standard value.
 - Filtered IC50 measurements and standardised selection criteria.
 - Created a cleaned dataset using SQL.
 
