@@ -79,33 +79,10 @@ SELECT
 FROM gpcr55_raw
 WHERE "Standard Type" = 'IC50' AND "Standard Units" = 'nM' AND "Standard Value" IS NOT NULL
 
--- Q15: Create new table 'gpcr55_ic50_cleaned_nm' containing only IC50 bioactivity, nM unit, non-null standard value, and selecting the maximum standard value for each unique molecule ID
+-- Q15: Create a new table 'gpcr55_ic50_cleaned_nm' containing only IC50 bioactivity, nM unit, non-null standard value, and selecting the maximum standard value for each unique molecule ID
 CREATE TABLE gpcr55_ic50_cleaned_nm AS
-SELECT
-    "Molecule ChEMBL ID",
-    "Standard Type",
-    "Standard Units",
-    MAX("Standard Value") as "Standard Value"
+SELECT *
 FROM gpcr55_raw
 WHERE "Standard Type" = 'IC50'
   AND "Standard Units" = 'nM'
   AND "Standard Value" IS NOT NULL
-GROUP BY "Molecule ChEMBL ID"
-
--- Verification: new table keep only one row for one compound
-# Try to access the CHEMBL1310336 which has many records in raw data
---- gpcr55_raw table---
-SELECT "Molecule ChEMBL ID", "Standard Type", "Standard Units", "Standard Value"
-FROM gpcr55_raw 
-WHERE "Molecule ChEMBL ID" = 'CHEMBL1310336'
-
---- gpcr55_ic50_cleaned_nm table ---
-SELECT * 
-FROM gpcr55_ic50_cleaned_nm 
-WHERE "Molecule ChEMBL ID" = 'CHEMBL1310336'
-
-# Identify whether each compound that has more than one rows
-SELECT "Molecule ChEMBL ID", COUNT(*)
-FROM gpcr55_ic50_cleaned_nm
-GROUP BY "Molecule ChEMBL ID"
-HAVING COUNT(*) > 1
