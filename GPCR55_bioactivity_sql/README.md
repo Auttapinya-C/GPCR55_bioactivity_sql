@@ -23,12 +23,12 @@ Google Colab
 
 ## Key Tasks
 
-Explored bioactivity records using SELECT and WHERE.
-Identified missing values.
-Investigated duplicate compound records.
-Grouped bioactivity measurements by assay type.
-Filtered IC50 measurements and standardised selection criteria.
-Created a cleaned dataset using SQL.
+- Explored bioactivity records using SELECT and WHERE.
+- Identified missing values.
+- Investigated duplicate compound records.
+- Grouped bioactivity measurements by standard value.
+- Filtered IC50 measurements and standardised selection criteria.
+- Created a cleaned dataset using SQL.
 
 ## Key SQL Concepts
 
@@ -41,7 +41,7 @@ SELECT, WHERE, ORDER BY, GROUP BY, HAVING, COUNT, DISTINCT, CASE WHEN, JOIN, CRE
 
 ## Learning Outcomes
 
-Developed practical experience in SQL-based bioactivity data exploration and data cleaning, providing a foundation for future cheminformatics and machine learning projects.
+Gained practical experience in SQL-based bioactivity data exploration and cleaning, laying a foundation for future cheminformatics and machine learning projects.
 
 ## Data Source
 
